@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PALABOY DUI</title><link rel="stylesheet" href="style.css?v=palaboy-left-menu-v14">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div id="menu" class="menu startup-hidden">
+  <div class="banner"><video id="palaboyBannerVideo" class="bannerVideo" autoplay muted loop playsinline preload="auto"><source src="assets/palaboy-intro.mp4" type="video/mp4"></video><div class="bannerText">PALABOY</div></div>
+  <div class="titlebar"><span id="path">Main Menu</span><span id="counter">1 / 7</span></div>
+  <div id="tabs" class="tabs hidden"></div>
+  <div id="rows" class="rows"></div>
+<div class="footer">
+  <span class="footer-left"><i class="fa-brands fa-discord"></i> discord.gg/palaboymenu</span>
+  <span id="counter-footer">1/7</span>
+</div>
+</div>
+<div id="notify" class="notify"></div>
+<div id="keyboard" class="keyboard hidden"><div id="keyboardTitle">Input</div><div id="keyboardValue"></div></div>
+<div id="binds" class="binds hidden"></div>
+
+<div id="freecamOverlay" class="fc-overlay hidden">
+  <div class="fc-head"><span>PALABOY</span><b>FREECAM</b></div>
+  <div id="freecamRows" class="fc-rows"></div>
+  <div class="fc-foot"><span>Q / E SELECT</span><span>WHEEL SCROLL</span></div>
+</div>
+<script src="app.js?v=palaboy-left-menu-v14"></script>
+</body></html>
